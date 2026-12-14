@@ -195,3 +195,23 @@ window.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.percent').forEach(el => percentObserver.observe(el));
     document.querySelectorAll('.stat-number[data-count]').forEach(el => statObserver.observe(el));
 });
+
+// Mobile Hamburger Menu Toggle
+document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenuBtn = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+
+    if (mobileMenuBtn && navLinks) {
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    }
+
+
+    const links = navLinks.querySelectorAll('a');
+    links.forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    });
+});
