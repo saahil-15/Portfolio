@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil Nerpagar | Full Stack Developer & MCA Student</title>
+    <meta name="description"
+        content="Portfolio of Sahil Nerpagar — MCA student and full stack developer building responsive web applications with the MERN stack.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sahil Nerpagar | Full Stack Developer">
+    <meta property="og:description" content="Portfolio of Sahil Nerpagar — MCA student and full stack developer.">
+    <meta property="og:image" content="profile.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/jpeg" href="profile.jpeg">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="particles" aria-hidden="true"></div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar" aria-label="Primary">
+            <div class="logo"><span>Portfolio</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li> <!-- Naya Link Add Kiya -->
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-image hidden" style="transition-delay:100ms;">
+            <img src="profile.jpeg" alt="Sahil Nerpagar" onclick="openImage()">
+        </div>
+        <div class="hero-content">
+            <h3 class="hidden">Hi, I'm</h3>
+            <h1 class="hidden" style="transition-delay:200ms;"><span>Sahil</span> Nerpagar</h1>
+            <h2 class="hidden" style="transition-delay:400ms;">
+                <span id="typed-text"></span>
+                <span class="cursor" aria-hidden="true">|</span>
+            </h2>
+            <p class="hidden" style="transition-delay:600ms;">
+                Passionate about software development and creating solutions that make an impact.
+                I enjoy learning new technologies, building projects, and continuously improving
+                my skills through hands-on experience.
+            </p>
+            <p class="hidden" style="transition-delay:600ms;">
+                This portfolio reflects my journey, projects, and dedication to learning,
+                innovation, and professional growth.
+            </p>
+            <div class="hero-btns hidden" style="transition-delay:900ms;">
+                <a href="#" class="btn" onclick="openAchievement(); return false;">
+                    Achievements <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="sahil-resume.pdf" class="btn-outline" download="Sahil-Resume.pdf">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About, Skills, Education -->
+    <section id="about" class="grid-section">
+
+        <!-- About -->
+        <div class="card hidden" style="transition-delay:0.1s;">
+            <h2><i class="fa-regular fa-user" aria-hidden="true"></i> About Me</h2>
+            <p class="about-text">
+                Hello! I'm Sahil Nerpagar, a second-year MCA
+                student at Bhagwan Mahavir College, Surat.
+                I enjoy turning ideas into practical solutions and continuously
+                challenging myself through hands-on learning and real-world
+                projects. I believe in learning by building, improving through
+                experience, and staying curious about new technologies.
+                <br>
+                Currently, I am focused on growing as a developer, strengthening
+                my problem-solving abilities, and preparing for opportunities
+                that help me gain industry experience and create meaningful impact.
+            </p>
+            <button class="read-btn" onclick="openAbout()">
+                Read More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <!-- Skills -->
+        <div class="card hidden" id="skills" style="transition-delay:0.4s;">
+            <h2><i class="fa-solid fa-code" aria-hidden="true"></i> Skills</h2>
+            <div class="tech-grid">
+                <div class="tech-item"><i class="devicon-html5-plain" aria-hidden="true"></i><span>HTML5</span></div>
+                <div class="tech-item"><i class="devicon-css3-plain" aria-hidden="true"></i><span>CSS3</span></div>
+                <div class="tech-item"><i class="devicon-javascript-plain"
+                        aria-hidden="true"></i><span>JavaScript</span></div>
+                <div class="tech-item"><i class="devicon-bootstrap-plain" aria-hidden="true"></i><span>Bootstrap</span>
+                </div>
+                <div class="tech-item"><i class="devicon-react-plain" aria-hidden="true"></i><span>React.js</span></div>
+                <div class="tech-item"><i class="devicon-nodejs-plain" aria-hidden="true"></i><span>Node.js</span></div>
+                <div class="tech-item"><i class="devicon-express-original"
+                        aria-hidden="true"></i><span>Express.js</span></div>
+                <div class="tech-item"><i class="devicon-mongodb-plain" aria-hidden="true"></i><span>MongoDB</span>
+                </div>
+                <div class="tech-item"><i class="devicon-mysql-plain" aria-hidden="true"></i><span>MySQL</span></div>
+                <div class="tech-item"><i class="devicon-git-plain" aria-hidden="true"></i><span>Git</span></div>
+                <div class="tech-item"><i class="devicon-github-original" aria-hidden="true"></i><span>GitHub</span>
+                </div>
+                <div class="tech-item"><i class="devicon-python-plain" aria-hidden="true"></i><span>Python</span></div>
+            </div>
+        </div>
+        <!-- EXPERIENCE (FINAL - VIEW OFFER LETTER) -->
+        <div class="card hidden" id="experience" style="transition-delay:0.5s;">
+            <h2><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Experience</h2>
+
+            <div
+                style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 20px; margin-top: 15px;">
+
+                <div
+                    style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px;">
+                    <div>
+                        <h3 style="color: #fff; margin-bottom: 5px; font-size: 1.2rem;">Web Developer Intern</h3>
+                        <p style="color: #a0a0a0; font-size: 0.95rem; margin-bottom: 10px;">
+                            <i class="fa-solid fa-building" aria-hidden="true"></i>
+                            <!-- Company Link -->
+                            <a href="https://www.pynexia.com/" target="_blank" rel="noopener noreferrer"
+                                style="color: #8b8bff; text-decoration: none; font-weight: 500;">
+                                Pynexia Technology
+                            </a>
+                            <span style="margin: 0 8px;">|</span> Nagpur, India (Remote)
+                        </p>
+                    </div>
+                    <span
+                        style="background: rgba(100, 100, 255, 0.2); color: #8b8bff; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; border: 1px solid rgba(100, 100, 255, 0.3);">
+                        Nov 2026 - Dec 2026
+                    </span>
+                </div>
+
+                <p class="edu-desc" style="margin-top: 15px; font-size: 0.95rem; line-height: 1.6;">
+                    Selected for a 1-month Virtual Web Development Internship. Currently gaining hands-on industry
+                    exposure by working on real-world coding tasks, practical technical challenges, and building
+                    verifiable projects to strengthen my developer portfolio.
+                </p>
+
+                <div style="margin-top: 20px;">
+                    <!-- View Offer Letter Button -->
+                    <a href="cirtificate/offer-letter.pdf" target="_blank" rel="noopener noreferrer" class="btn"
+                        style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; font-size: 0.9rem; border-radius: 8px;">
+                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View Offer Letter
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+        <!-- Education -->
+        <div class="card hidden education-card" id="education" style="transition-delay:0.6s;">
+            <h2><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</h2>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                    <div class="timeline-content">
+                        <span class="year-badge">2026 - Present</span>
+                        <div class="edu-top">
+                            <div>
+                                <h3>🎓 Master of Computer Applications (MCA)</h3>
+                                <p class="college lpu-college">
+                                    <i class="fa-solid fa-building-columns" aria-hidden="true"></i> Bhagwan Mahavir
+                                    University, Surat
+                                </p>
+                                <p class="edu-desc">
+                                    Currently pursuing MCA with a focus on Full Stack Web Development, Software
+                                    Engineering, Database Management, and Modern Web Technologies.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fa-solid fa-school" aria-hidden="true"></i></div>
+                    <div class="timeline-content">
+                        <span class="year-badge">2022 - 2025</span>
+                        <h3>🎓 Bachelor of Computer Applications (BCA)</h3>
+                        <p class="college">
+                            <i class="fa-solid fa-building-columns" aria-hidden="true"></i> SDJ International College
+                            Veer Narmad South Gujarat University (VNSGU), Surat
+                        </p>
+                        <p class="edu-desc">CGPA: 7.72 / 10</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+                    <div class="timeline-content">
+                        <span class="year-badge">2020 - 2022</span>
+                        <h3>🎓 Higher Secondary Certificate (HSC) – Class 12</h3>
+                        <p class="college">
+                            <i class="fa-solid fa-school" aria-hidden="true"></i> Shree Gurukrupa Vidhya Sankul GSEB
+                            Board
+                        </p>
+                        <p class="edu-desc">Percentage: 75%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+        <div class="section-title" style="margin-bottom: 50px;">
+            <span>••• STATS</span>
+            <h2>Professional <span>Highlights</span></h2>
+            <p>My journey in numbers — a snapshot of my learning and achievements.</p>
+        </div>
+        <div class="stats-container">
+            <div class="stat-card hidden">
+                <i class="fa-solid fa-code stat-icon" aria-hidden="true"></i>
+                <div class="stat-number" data-count="10">0+</div>
+                <h3>Projects Completed</h3>
+                <p>Real-world development projects</p>
+            </div>
+            <div class="stat-card hidden">
+                <i class="fa-solid fa-laptop-code stat-icon" aria-hidden="true"></i>
+                <div class="stat-number" data-count="1">0+</div>
+                <h3>Years Learning</h3>
+                <p>Continuous coding practice</p>
+            </div>
+            <div class="stat-card hidden">
+                <i class="fa-solid fa-graduation-cap stat-icon" aria-hidden="true"></i>
+                <div class="stat-number" style="font-size:2.2rem;">MCA</div>
+                <h3>Student</h3>
+                <p>Master of Computer Applications</p>
+            </div>
+            <div class="stat-card hidden">
+                <i class="fa-solid fa-award stat-icon" aria-hidden="true"></i>
+                <div class="stat-number" data-count="5">0+</div>
+                <h3>Certificates</h3>
+                <p>Technical courses and achievements</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="premium-projects">
+        <div class="project-header">
+            <h2><i class="fa-solid fa-code" aria-hidden="true"></i> Projects</h2>
+        </div>
+        <div class="premium-grid">
+
+            <!-- Project 1 -->
+            <div class="premium-card hidden card-2">
+                <div class="project-image">
+                    <img src="leavepro.png" alt="LeavePro Employee Leave Management System preview" loading="lazy">
+                </div>
+                <div class="project-info">
+                    <div class="title-row">
+                        <div class="title-left">
+                            <div class="project-icon">
+                                <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                            </div>
+                            <h3>LeavePro - Leave Management System</h3>
+                        </div>
+                    </div>
+                    <p>
+                        LeavePro is a full-stack Employee Leave Management System that allows employees to apply for
+                        leave, track leave balances, and view request history. Managers can manage employees, review
+                        applications, and approve or reject leave requests through a secure dashboard with role-based
+                        access and JWT authentication.
+                    </p>
+                    <br>
+                    <div class="tech-tags">
+                        <span class="tag-html">HTML5</span>
+                        <span class="tag-css">CSS3</span>
+                        <span class="tag-js">JavaScript</span>
+                        <span class="tag-react">React.js</span>
+                        <span class="tag-node">Node.js</span>
+                        <span class="tag-express">Express.js</span>
+                        <span class="tag-mongo">MongoDB</span>
+                        <span class="tag-js">JWT</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://leavepro-leave-management-system.vercel.app" target="_blank"
+                            rel="noopener noreferrer" class="view-btn">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://github.com/sahil-7878/Leavepro-Leave-Management-System" target="_blank"
+                            rel="noopener noreferrer" class="github-btn" aria-label="LeavePro source on GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project  -->
+            <div class="premium-card hidden card-3">
+                <div class="project-image"><img src="franky junction.jpg"
+                        alt="Franky Junction food ordering project preview" loading="lazy"></div>
+                <div class="project-info">
+                    <div class="title-row">
+                        <div class="title-left">
+                            <div class="project-icon"><i class="fa-solid fa-burger" aria-hidden="true"></i></div>
+                            <h3>Franky Junction – Online Food Ordering Website</h3>
+                        </div>
+                    </div>
+                    <p>
+                        Franky Junction is a responsive online food ordering website developed to provide users with a
+                        simple and convenient way to explore menus and place food orders. The website features an
+                        intuitive interface, categorized food items, and a mobile-friendly design, ensuring a smooth
+                        user experience across all devices.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tag-html">HTML</span>
+                        <span class="tag-css">CSS</span>
+                        <span class="tag-js">JavaScript</span>
+                        <span class="tag-node">Node.js</span>
+                        <span class="tag-express">Express.js</span>
+                        <span class="tag-mongo">MongoDB</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://frankie-phi.vercel.app/" target="_blank" rel="noopener noreferrer"
+                            class="view-btn">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://github.com/sahil-7878/frankie" target="_blank" rel="noopener noreferrer"
+                            class="github-btn" aria-label="Franky Junction source on GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Project 3 -->
+            <div class="premium-card hidden card-2">
+                <div class="project-image"><img src="blog.jpg" alt="Blog Publishing Platform project preview"
+                        loading="lazy"></div>
+                <div class="project-info">
+                    <div class="title-row">
+                        <div class="title-left">
+                            <div class="project-icon"><i class="fa-brands fa-blogger" aria-hidden="true"></i></div>
+                            <h3>Blog Publishing Platform</h3>
+                        </div>
+                    </div>
+                    <p>
+                        A full-stack MERN Blog Publishing Platform that enables users to register, log in securely, and
+                        create, edit, delete, and manage blog posts. The application features JWT-based authentication,
+                        role-based access, responsive design, and a clean user interface, providing a seamless blogging
+                        experience across desktop and mobile devices.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tag-html">HTML5</span>
+                        <span class="tag-css">CSS3</span>
+                        <span class="tag-js">JavaScript</span>
+                        <span class="tag-node">Node.js</span>
+                        <span class="tag-express">Express.js</span>
+                        <span class="tag-mongo">MongoDB</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://blog-publishing-website-1.onrender.com" target="_blank"
+                            rel="noopener noreferrer" class="view-btn">
+                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://github.com/sahil-7878/Blog-Publishing-Website" target="_blank"
+                            rel="noopener noreferrer" class="github-btn"
+                            aria-label="Blog Publishing Platform source on GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services-section hidden">
+        <div class="section-title">
+            <span>••• SERVICES</span>
+            <h2>What Can <span>I Do</span></h2>
+            <p>I create modern, responsive and scalable digital solutions.</p>
+        </div>
+        <div class="services-container">
+            <div class="service-card hidden">
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                <h3>Frontend Development</h3>
+                <p>Building responsive and interactive websites using HTML, CSS, JavaScript and modern UI practices.</p>
+            </div>
+            <div class="service-card hidden">
+                <i class="fa-solid fa-server" aria-hidden="true"></i>
+                <h3>Backend Development</h3>
+                <p>Creating APIs and backend systems using Node.js, Express.js and MongoDB.</p>
+            </div>
+            <div class="service-card hidden">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                <h3>Full Stack Development</h3>
+                <p>Developing complete web applications from frontend design to database integration.</p>
+            </div>
+            <div class="service-card hidden">
+                <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+                <h3>Responsive Design</h3>
+                <p>Creating websites that work smoothly on desktop, tablet and mobile devices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect -->
+    <section class="connect-section hidden">
+        <div class="section-title">
+            <span>••• SOCIAL</span>
+            <h2>Let's <span>Connect</span></h2>
+            <p>Let's connect and create something amazing together.</p>
+        </div>
+        <div class="social-container">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mrsahil7878@gmail.com" target="_blank"
+                rel="noopener noreferrer" class="social-card">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <h3>Email</h3>
+            </a>
+            <a href="https://github.com/sahil-7878" target="_blank" rel="noopener noreferrer" class="social-card">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <h3>GitHub</h3>
+            </a>
+            <a href="https://www.linkedin.com/in/sahilnerpagar/" target="_blank" rel="noopener noreferrer"
+                class="social-card">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                <h3>LinkedIn</h3>
+            </a>
+            <a href="https://www.instagram.com/mr_saahil.15/" target="_blank" rel="noopener noreferrer"
+                class="social-card">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                <h3>Instagram</h3>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="hidden">
+        <div class="contact-heading">
+            <span>••• CONTACT</span>
+            <h2>Let's Build <span>Something Great</span></h2>
+            <p>Have a project in mind or a question? Drop me a message, I reply fast.</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <a href="https://wa.me/916359915993?text=Hi%20Sahil!%20I%20saw%20your%20portfolio%20and%20wanted%20to%20connect."
+                    target="_blank" rel="noopener noreferrer" class="contact-card hidden"
+                    style="transition-delay:0.0s;">
+                    <i class="fab fa-whatsapp" style="color: #25D366; font-size: 24px;" aria-hidden="true"></i>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>Quick reply • Click to chat</p>
+                    </div>
+                    <span aria-hidden="true">→</span>
+                </a>
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mrsahil7878@gmail.com" target="_blank"
+                    rel="noopener noreferrer" class="contact-card hidden" style="transition-delay:0.1s;">
+                    <i class="fas fa-envelope" style="color: #D44638; font-size: 20px;" aria-hidden="true"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>mrsahil7878@gmail.com</p>
+                    </div>
+                    <span aria-hidden="true">→</span>
+                </a>
+                <a href="https://github.com/sahil-7878" target="_blank" rel="noopener noreferrer"
+                    class="contact-card hidden" style="transition-delay:0.3s;">
+                    <i class="fab fa-github" style="color: #ffffff; font-size: 20px;" aria-hidden="true"></i>
+                    <div>
+                        <h3>GitHub</h3>
+                        <p>sahil-7878</p>
+                    </div>
+                    <span aria-hidden="true">→</span>
+                </a>
+                <a href="https://www.linkedin.com/in/sahilnerpagar/" target="_blank" rel="noopener noreferrer"
+                    class="contact-card hidden" style="transition-delay:0.5s;">
+                    <i class="fab fa-linkedin" style="color: #0A66C2; font-size: 20px;" aria-hidden="true"></i>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <p>Sahil Nerpagar</p>
+                    </div>
+                    <span aria-hidden="true">→</span>
+                </a>
+                <div class="contact-card hidden" style="transition-delay:0.7s;">
+                    <i class="fas fa-location-dot" style="color: #ffffff; font-size: 20px;" aria-hidden="true"></i>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Surat, Gujarat India</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form hidden" style="transition-delay:0.9s;" id="whatsappForm">
+                <input type="hidden" name="access_key" value="c5e62e09-566a-462c-a292-d1e8403ce820">
+                <input type="hidden" name="subject" value="New Portfolio Message">
+                <label for="formName" class="sr-only">Your Name</label>
+                <input type="text" name="name" id="formName" placeholder="Your Name" autocomplete="name" required>
+                <label for="formEmail" class="sr-only">Your Email Address</label>
+                <input type="email" name="email" id="formEmail" placeholder="Your Email Address" autocomplete="email"
+                    required>
+                <label for="formSubject" class="sr-only">Subject</label>
+                <input type="text" name="user_subject" id="formSubject" placeholder="Subject">
+                <label for="formMessage" class="sr-only">Your Message</label>
+                <textarea name="message" id="formMessage" placeholder="Your Message" required></textarea>
+
+                <button type="submit"
+                    style="background: #25D366; color: #ffffff; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i> Send via WhatsApp
+                </button>
+
+                <button type="button" onclick="sendEmailForm()"
+                    style="background: #555; color: #ffffff; margin-top: 10px; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                    <i class="fas fa-envelope" aria-hidden="true"></i> Send via Email
+                </button>
+
+                <div id="formStatus" role="status" aria-live="polite"
+                    style="margin-top: 15px; font-size: 14px; text-align: center;"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>© 2026 Sahil Nerpagar | All Rights Reserved ❤️</footer>
+
+    <!-- Popups -->
+    <div class="about-popup" id="aboutPopup" role="dialog" aria-modal="true" aria-labelledby="aboutPopupTitle"
+        aria-hidden="true">
+        <div class="popup-content">
+            <button class="close-btn" onclick="closeAbout()" aria-label="Close About dialog">&times;</button>
+            <h2 id="aboutPopupTitle">About Me</h2>
+            <p>
+                Beyond academics, I strongly believe that learning should
+                never stop. I enjoy exploring new ideas, understanding
+                different perspectives, and continuously working on my
+                personal and professional growth.
+                I see every challenge as an opportunity to learn something
+                new and improve myself. Whether it is learning a new concept,
+                working on a project, or solving a difficult problem, I try
+                to approach it with patience, dedication, and a positive mindset.
+                Apart from technical growth, I value discipline, teamwork,
+                adaptability, and effective communication. These qualities
+                help me work better with others and prepare me for real-world
+                professional environments.
+                In the coming years, I aim to gain industry experience,
+                contribute to impactful projects, and grow into a confident
+                Software Engineer who can create innovative solutions and
+                deliver value to people through technology.
+            </p>
+        </div>
+    </div>
+
+    <div class="about-popup" id="achievementPopup" role="dialog" aria-modal="true"
+        aria-labelledby="achievementPopupTitle" aria-hidden="true">
+        <div class="popup-content">
+            <button class="close-btn" onclick="closeAchievement()"
+                aria-label="Close Achievements dialog">&times;</button>
+            <h2 id="achievementPopupTitle">🏆 Achievements &amp; Certifications</h2>
+            <p><a href="cirtificate/html,css.jpg" target="_blank" rel="noopener noreferrer">🏆 HTML, CSS course
+                    Certificate</a></p>
+            <p><a href="cirtificate/full stack.jpg" target="_blank" rel="noopener noreferrer">💻 Full Stack Development
+                    Certificate</a></p>
+            <h3 style="color: #fff; margin-bottom: 10px; font-size: 1.1rem;"><i class="fa-solid fa-briefcase"
+                    style="color: #8b8bff;"></i> Internship Credentials</h3>
+            <p>
+                <a href="cirtificate/offer-letter.pdf" target="_blank" rel="noopener noreferrer">
+                    📄 Web Developer Intern Offer Letter (Pynexia Technology)
+                </a>
+            </p>
+            <p style="font-size: 0.85rem; color: #aaa; margin-top: 5px; font-style: italic;">
+                * Certificate of Completion and LOR will be added upon successful completion of the internship.
+            </p>
+        </div>
+    </div>
+
+    <div id="imagePopup" class="image-popup" role="dialog" aria-modal="true" aria-labelledby="imagePopupTitle"
+        aria-hidden="true">
+        <button class="close-image" onclick="closeImage()" aria-label="Close image">&times;</button>
+        <img src="profile.jpeg" class="full-image" alt="Sahil Nerpagar" loading="lazy">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
